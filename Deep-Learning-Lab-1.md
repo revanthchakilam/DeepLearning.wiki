@@ -69,6 +69,16 @@ I have imported the necessary packages and data from tensorflow mnist dataset. T
 ## Approach/Method: 
 
 
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1a.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1b.jpeg)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1c.jpeg)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1d.jpeg)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/tensor.JPG)
+
 
 
 
