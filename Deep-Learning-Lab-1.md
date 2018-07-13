@@ -14,7 +14,7 @@ This Wiki/Report contains the Deep Learning lab assignment (Lab 3) which has log
 
 # Objectives
 
-# Task 1: Linear Discriminant Analysis
+# Task 1: Implement Logistic Regression
 
 ## Approach/Method: 
 
@@ -62,3 +62,35 @@ I have imported the necessary packages and data from tensorflow mnist dataset. T
 ## Code
 
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/1code.JPG) 
+
+
+# Task 2: Word Embeddings
+
+## Approach/Method: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Parameters: N/A
+
+# Evaluation/Discussion: 
+The program logic is been tested with various kinds of inputs and successfully executed in all cases.
+
+# Conclusion:
+The above tasks are been implemented from knowledge gained via class lectures and In-class programming.
+
+# References:
+
+- https://stackoverflow.com/ (for logic and errors)
+- https://www.geeksforgeeks.org/ (programming basics and libraries)
+- https://www.youtube.com/
