@@ -18,4 +18,47 @@ This Wiki/Report contains the Deep Learning lab assignment (Lab 3) which has log
 
 ## Approach/Method: 
 
-I have imported the necessary packages and data from tensorflow mnist dataset. Then read the data set so that we can apply parameters to it. I have tried with different learning rates and combinations by changing the iteration size. I ahve done 3 experiments with different combinations rate=0.015 and 
+I have imported the necessary packages and data from tensorflow mnist dataset. Then read the data set so that we can apply parameters to it. I have tried with different learning rates and combinations by changing the iteration size. I have done 3 experiments with different combinations rate=0.015 and training iterations of sizes 10 and 30. Then I increased the training rate to 0.1 with training iterations size of 10 to analyze the scalars and see that when the accuracy is high the scalar graph is spread out widely and secondly when used with more iterations the accuracy is less and scalar graph is compressed. So increasing the learning rate is directly proportional to the speed the data trains and executes.
+
+### case 1: learning rate 0.015 | training iterations 10
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/1a.JPG)    
+
+### Accuracy: 
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/1b.JPG)  
+
+### Tensor board Scalar graph:
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/1c.JPG)  
+
+### Tensor board graph
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/1d.JPG)  
+
+### case 2: learning rate 0.015 | training iterations 30
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/2a.JPG)    
+
+### Accuracy: 
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/2b.JPG)  
+
+### Tensor Board Scalar graph:
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/2c.JPG)  
+
+### Tensor board graph
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/2d.JPG)  
+
+### case 3: learning rate 0.1 | training iterations 10
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/3a.JPG) 
+
+### Tensor Board scalar graph
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/3b.JPG) 
+
+## Code
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/logistic/1code.JPG) 
