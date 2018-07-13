@@ -68,14 +68,21 @@ I have imported the necessary packages and data from tensorflow mnist dataset. T
 
 ## Approach/Method: 
 
+I have used a plain text which has around less than 500 words with no special characters. I have zipped the data and reading the data file. Imported the required packages first finding the count of words in the text corpus having vocab size 2000 and performed 3 experiments with changing the learning rate of 0.0001, 0.001, 0.01 and analyzing the plots and tensor board graphs. The points are very near to each other when the learning rate is high which means because of increasing learning rate the training of data is faster.
 
+### around 500 words with 20 iterations, learning rate 0.0001
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1a.JPG)
 
+### learning rate 0.0001
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1b.jpeg)
 
+### learning rate 0.001
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1c.jpeg)
 
+### learning rate 0.01
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1d.jpeg)
+
+### Tensor Board scalar graph
 
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/tensor.JPG)
 
