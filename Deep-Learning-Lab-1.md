@@ -6,7 +6,7 @@ Team id # 16
 ***
 Deep Learning Lab #3
 ***
-Youtube link: 
+Youtube link: [Watch the video here](https://youtu.be/J4pgM-iHEX4)
 ***
 # Introduction
 
