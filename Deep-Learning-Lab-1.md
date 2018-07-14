@@ -76,15 +76,32 @@ I have used a plain text which has around less than 500 words with no special ch
 ### learning rate 0.0001
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1b.jpeg)
 
+### Tensor Board scalar graph (learning rate 0.0001)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/tensor.JPG)
+
+### around 500 words with 20 iterations, learning rate 0.001
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/2a.JPG)
+
 ### learning rate 0.001
+
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1c.jpeg)
+
+### Tensor Board scalar graph (learning rate 0.001)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/2b.JPG)
+
+### around 500 words with 20 iterations, learning rate 0.01
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/3a.JPG)
 
 ### learning rate 0.01
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/1d.jpeg)
 
-### Tensor Board scalar graph
+### Tensor Board scalar graph (learning rate 0.01)
 
-![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/tensor.JPG)
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab1/documentation/wordembeddings/3b.JPG)
 
 
 
