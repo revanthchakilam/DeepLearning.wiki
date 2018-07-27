@@ -49,4 +49,30 @@ I have found best results with Wikipedia dataset (plain text dataset) with Adam 
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/grad1.JPG)
 
 
+# Task 2: Text Classification with RNN LSTM
+
+## Approach/Method: 
+
+I have used the same wikipedia dataset which is not used in the class. I have calculated the accuracy and loss using all the RMS optimiser with different learning rates and iteration steps and tried to analyse which combination is suited for the classification using RNN LTSM
+
+I think that basic lstm worked well with the 0.01 learning rate and more number of iterations. By increasing the learning rate I wast unable to catch the accuracy and with multi rnn using 2 stack unlike the basic also gave good accuracy with the 0.01 learning rate
+
+### code
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/code1.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/code2.JPG)
+
+### Results 
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/results.JPG)
+
+### Tensor Board Graphs
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/tf_0.01.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/tf_1.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/tf_2.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_rnn_lstm/tf_graph.JPG)
 
