@@ -95,15 +95,15 @@ I ahve used Cifar10 dataset. Load the data and find the accuracy using all the f
 
 Well Adam optimiser gave the better accuracy compared to other optimiser with the Cifar10 dataset. RMS prop optimiser is also almost second in the race. With 500 steps Adam wins the race with almost 0.90 accuracy. Gradient and dagrad works very poor with Cifar10 dataset. When increased the steps tp 1000 the same trend followed by adam optimiser leading with RMS as second. Adagrad and gradient opt have poor outputs
 
-### Results
-
-![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/image_cnn/results.JPG)
-
 ### Code 
 
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/image_cnn/Code.JPG)
 
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/image_cnn/code1.JPG)
+
+### Results
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/image_cnn/results.JPG)
 
 ### Tensor Board graphs
 
