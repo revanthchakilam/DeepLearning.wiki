@@ -15,3 +15,34 @@ This Wiki/Report contains the Deep Learning lab assignment (Lab 4) which has Neu
 # Objectives
 
 The objective of this lab assignment is to apply CNN on text classfication and image classfication followed by RNN with text classification and comparing CNN vs RNN for text classfication
+
+# Task 1: Text Classification with CNN
+
+## Approach/Method: 
+
+### code
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/code.JPG)
+
+### Results
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/results.JPG)
+
+### Tensor Board Graphs
+
+### Adam Optimiser
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/adam1.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/adam2.JPG)
+
+### RMS Optimiser
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/rms1.JPG)
+
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/rms2.JPG)
+
+### Gradient Descent Optimiser
+![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/grad1.JPG)
+
+
+
