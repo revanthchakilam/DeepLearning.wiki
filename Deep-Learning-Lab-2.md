@@ -20,6 +20,10 @@ The objective of this lab assignment is to apply CNN on text classfication and i
 
 ## Approach/Method: 
 
+I have used the wikipedia dataset which is not used in the class. I have calculated the accuracy and loss using all the three different optimisers and tried to analyse which optimiser suits well for the model dataset. 
+
+I have found best results with Wikipedia dataset (plain text dataset) with Adam optimiser gives the most accuracy and minute loss. And using RMS optimiser and reducing the number of epochs we get the best results for accuracy as well. So in conclusion using RMS optimiser with number of epochs gives the best result. And same hyper parameters with adam optimiser also gives better results.
+
 ### code
 ![](https://github.com/revanthchakilam/DeepLearning/blob/master/DL_Lab2/documentation/text_cnn/code.JPG)
 
